@@ -1,0 +1,1 @@
+game.Players.localplayers:kick (" tham vừa thôi ")
